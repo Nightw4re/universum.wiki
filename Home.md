@@ -55,4 +55,8 @@ Someone calls it QoL, and someone calls it cheats; usage is up to you. But you c
 * [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) hold more items in your inventory; this is the right way to explore.
 * [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass), [Explorer's Compass](https://www.curseforge.com/minecraft/mc-mods/explorers-compass) and more.
 
+## Second factor of difficulty
+
+As time flies, mobs around you will power up, and an additional factor for difficulty is your in-game age. The mobs around you grow up together with you, you can notice their level. This is driven by [Silent's Power Scale](https://www.curseforge.com/minecraft/mc-mods/silents-power-scale) mod. 
+
 Keep in mind, as a modpack, we will try to rebalance the game since not many mods are designed to work together, so recipes or usage might be changed.
